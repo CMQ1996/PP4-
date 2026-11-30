@@ -959,13 +959,6 @@ that can be modified without affecting the original project.
 
 ## Credits and Acknowledgements
 
-### Related Projects
-
-- [Django Blog by LinusBwana](https://github.com/LinusBwana/django-blog)
-  was identified as a comparable Django project during
-  the final documentation stage, with similar functionality
-  including user authentication, post management and commenting.
-
 ### Technical Resources
 
 - [Django](https://docs.djangoproject.com/) - Web
@@ -1010,6 +1003,9 @@ that can be modified without affecting the original project.
 - Code Institute for providing the Full Stack Software
   Development course, learning materials and PostgreSQL
   database resource.
+
+- [Django Blog by LinusBwana](https://github.com/LinusBwana/django-blog)
+  Was used as inspiration and reference for this Django site. 
 
 - [ChatGPT](https://chatgpt.com/) was used to
   assist with development, code suggestions,
