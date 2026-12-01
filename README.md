@@ -411,51 +411,67 @@ The application uses Django ModelForms to process user input.
 
 ---
 
-## Agile Development Process
+## Agile Methodology
 
-NewsHub was developed incrementally, with individual features
-implemented and tested throughout the development process.
+NewsHub was organised using Agile principles, with functionality divided into user stories and prioritised according to the requirements of the application.
 
-Git and GitHub were used to maintain version control and
-record changes to the application.
+### GitHub Projects
 
-### Development Stages
+GitHub Projects provides a Kanban-style project board for organising user stories, tracking tasks and recording the completion of functionality.
 
-1. Django project setup.
-2. PostgreSQL database configuration.
-3. Database model creation.
-4. User authentication and registration.
-5. News post CRUD functionality.
-6. Comment CRUD functionality.
-7. User authentication and ownership checks.
-8. CSS styling and responsive design.
-9. Heroku deployment.
-10. Testing, debugging and code validation.
-11. Project documentation.
+The project board contains five workflow stages:
+
+- Backlog
+- Ready
+- In Progress
+- In Review
+- Done
+
+User stories were created as GitHub Issues, with acceptance criteria defining the expected functionality.
+
+[View the Agile Project Board](https://github.com/users/CMQ1996/projects/3/views/1)
+
+![Agile Project Board](documentation/agile/agile-board.png)
+
+### User Story Completion
+
+| Issue | User Story | Status |
+| --- | --- | --- |
+| #1 | As a visitor, I can view news posts | Completed |
+| #2 | As a user, I can register and log in | Completed |
+| #3 | As a user, I can create a news post | Completed |
+| #4 | As an author, I can edit my post | Completed |
+| #5 | As an author, I can delete my post | Completed |
+| #6 | As a user, I can add comments | Completed |
+| #7 | As a commenter, I can edit and delete my comments | Completed |
+| #8 | As a user, I can upvote news posts | Deferred |
 
 ### MoSCoW Prioritisation
 
-The following table provides a retrospective overview of
-feature priorities using the MoSCoW method.
+The MoSCoW prioritisation method was used to distinguish essential functionality from potential future improvements.
 
-| Priority | Features |
-|---|---|
-| Must Have | User authentication, post CRUD, comment CRUD, database integration and ownership checks |
-| Should Have | Responsive design, clear navigation and delete confirmation pages |
-| Could Have | Custom favicon and additional visual improvements |
-| Won't Have (Current Release) | Article categories, search functionality, likes and user profiles |
+| Priority | Functionality |
+| --- | --- |
+| Must Have | User registration, authentication, viewing news posts and post CRUD functionality |
+| Should Have | Comment CRUD functionality, content ownership permissions and responsive design |
+| Could Have | Upvoting news posts, search and additional interaction features |
+| Won't Have (This Release) | Advanced recommendation systems and real-time notifications |
+
+### Project Progress
+
+Seven of the eight original GitHub Issues have been completed.
+
+The upvoting feature remains in the backlog as a potential future improvement. Development prioritised authentication, post management, commenting and content ownership permissions.
+
+The project board was updated during the final documentation stage to accurately reflect the functionality delivered.
 
 ### Version Control
 
-Git was used throughout development to track changes,
-implement features and resolve bugs.
+Git and GitHub were used throughout development to record changes, implement functionality, resolve bugs and maintain the project's source code.
 
-GitHub was used to store the project repository and
-provide a record of development progress.
+[View GitHub Issues](https://github.com/CMQ1996/PP4-/issues)
 
-The commit history can be viewed using the following link:
-
-[NewsHub GitHub Commit History](https://github.com/CMQ1996/PP4-/commits/main)
+[View GitHub Commit History](https://github.com/CMQ1996/PP4-/commits/main/)
 
 ## Testing
 
