@@ -1,7 +1,7 @@
-
 from django.shortcuts import render, get_object_or_404, redirect
 from django.http import HttpResponseForbidden
 from django.contrib.auth.decorators import login_required
+from django.contrib import messages
 
 from .models import Post, Comment
 from .forms import PostForm, CommentForm
@@ -28,6 +28,8 @@ def post_detail(request, pk):
             comment.author = request.user
             comment.save()
 
+            messages.success(request, "Comment successfully added.")
+
             return redirect('post_detail', pk=post.pk)
     else:
         comment_form = CommentForm()
@@ -48,6 +50,8 @@ def post_create(request):
             post = form.save(commit=False)
             post.author = request.user
             post.save()
+
+            messages.success(request, "Post successfully created.")
 
             return redirect('post_detail', pk=post.pk)
     else:
@@ -70,6 +74,7 @@ def post_edit(request, pk):
 
         if form.is_valid():
             form.save()
+            messages.success(request, "Post successfully updated.")
             return redirect('post_detail', pk=post.pk)
     else:
         form = PostForm(instance=post)
@@ -88,6 +93,7 @@ def post_delete(request, pk):
 
     if request.method == 'POST':
         post.delete()
+        messages.success(request, "Post successfully deleted.")
         return redirect('post_list')
 
     return render(
@@ -111,6 +117,7 @@ def comment_edit(request, pk):
 
         if form.is_valid():
             form.save()
+            messages.success(request, "Comment successfully updated.")
             return redirect('post_detail', pk=comment.post.pk)
     else:
         form = CommentForm(instance=comment)
@@ -133,6 +140,7 @@ def comment_delete(request, pk):
     if request.method == 'POST':
         post_pk = comment.post.pk
         comment.delete()
+        messages.success(request, "Comment successfully deleted.")
         return redirect('post_detail', pk=post_pk)
 
     return render(request, 'news/comment_confirm_delete.html', {

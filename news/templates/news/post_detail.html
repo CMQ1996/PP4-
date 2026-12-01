@@ -25,7 +25,15 @@
         <a href="{% url 'post_list' %}">Back to Homepage</a>
     </header>
 
-    <main>
+       <main>
+        {% if messages %}
+            {% for message in messages %}
+                <div class="message {{ message.tags }}" role="status">
+                    {{ message }}
+                </div>
+            {% endfor %}
+        {% endif %}
+
         <article>
             <h2>{{ post.title }}</h2>
 
