@@ -413,11 +413,15 @@ The application uses Django ModelForms to process user input.
 
 ## Agile Methodology
 
-NewsHub was organised using Agile principles, with functionality divided into user stories and prioritised according to the requirements of the application.
+NewsHub was organised using Agile principles, with
+functionality divided into user stories and prioritised
+according to the requirements of the application.
 
 ### GitHub Projects
 
-GitHub Projects provides a Kanban-style project board for organising user stories, tracking tasks and recording the completion of functionality.
+GitHub Projects provides a Kanban-style project board
+for organising user stories, tracking tasks and recording
+the completion of functionality.
 
 The project board contains five workflow stages:
 
@@ -427,52 +431,69 @@ The project board contains five workflow stages:
 - In Review
 - Done
 
-User stories were created as GitHub Issues, with acceptance criteria defining the expected functionality.
+User stories were created as GitHub Issues, with acceptance
+criteria defining the expected functionality.
 
 [View the Agile Project Board](https://github.com/users/CMQ1996/projects/3/views/1)
 
 ![Agile Project Board](documentation/agile/agile-board.png)
 
-### User Story Completion
+### User Story Completion and Project Goals
 
-| Issue | User Story | Status |
-| --- | --- | --- |
-| #1 | As a visitor, I can view news posts | Completed |
-| #2 | As a user, I can register and log in | Completed |
-| #3 | As a user, I can create a news post | Completed |
-| #4 | As an author, I can edit my post | Completed |
-| #5 | As an author, I can delete my post | Completed |
-| #6 | As a user, I can add comments | Completed |
-| #7 | As a commenter, I can edit and delete my comments | Completed |
-| #8 | As a user, I can upvote news posts | Deferred |
+| Issue | User Story | Project Goal | Status |
+|---|---|---|---|
+| [#1](https://github.com/CMQ1996/PP4-/issues/1) | Browse and read news articles | Accessible news content | Completed |
+| [#2](https://github.com/CMQ1996/PP4-/issues/2) | Register, log in, log out and protect user content | Authentication and authorisation | Completed |
+| [#3](https://github.com/CMQ1996/PP4-/issues/3) | Create news posts | Post CRUD functionality | Completed |
+| [#4](https://github.com/CMQ1996/PP4-/issues/4) | Edit own news posts | Post CRUD functionality | Completed |
+| [#5](https://github.com/CMQ1996/PP4-/issues/5) | Delete own news posts | Post CRUD functionality | Completed |
+| [#6](https://github.com/CMQ1996/PP4-/issues/6) | Add comments | Community interaction | Completed |
+| [#7](https://github.com/CMQ1996/PP4-/issues/7) | Edit and delete own comments | Comment CRUD functionality | Completed |
+| [#8](https://github.com/CMQ1996/PP4-/issues/8) | Upvote news posts | Additional user interaction | Deferred |
+| [#9](https://github.com/CMQ1996/PP4-/issues/9) | Manage website content as an administrator | Secure content administration | Completed |
+| [#10](https://github.com/CMQ1996/PP4-/issues/10) | Access the website on different devices | Responsive and accessible design | Completed |
+
+The 14 implemented user stories documented in this README
+are represented across nine completed GitHub Issues.
+Related user stories are grouped together where appropriate.
 
 ### MoSCoW Prioritisation
 
-The MoSCoW prioritisation method was used to distinguish essential functionality from potential future improvements.
+The MoSCoW prioritisation method was used to distinguish
+essential functionality from potential future improvements.
+
+The following table summarises the final project priorities.
 
 | Priority | Functionality |
-| --- | --- |
-| Must Have | User registration, authentication, viewing news posts and post CRUD functionality |
-| Should Have | Comment CRUD functionality, content ownership permissions and responsive design |
+|---|---|
+| Must Have | Registration, authentication, viewing news posts, post CRUD, ownership protection, administration and responsive design |
+| Should Have | Comment CRUD functionality |
 | Could Have | Upvoting news posts, search and additional interaction features |
 | Won't Have (This Release) | Advanced recommendation systems and real-time notifications |
 
 ### Project Progress
 
-Seven of the eight original GitHub Issues have been completed.
+Nine of the ten GitHub Issues have been completed.
 
-The upvoting feature remains in the backlog as a potential future improvement. Development prioritised authentication, post management, commenting and content ownership permissions.
+The upvoting feature remains in the backlog as a potential
+future improvement.
 
-The project board was updated during the final documentation stage to accurately reflect the functionality delivered.
+Issues #9 and #10 were documented retrospectively during
+the final project review to reflect administration and
+responsive design functionality already implemented.
+
+The project board was updated during the final documentation
+stage to accurately reflect the functionality delivered.
 
 ### Version Control
 
-Git and GitHub were used throughout development to record changes, implement functionality, resolve bugs and maintain the project's source code.
+Git and GitHub were used throughout development to record
+changes, implement functionality, resolve bugs and maintain
+the project's source code.
 
 [View GitHub Issues](https://github.com/CMQ1996/PP4-/issues)
 
 [View GitHub Commit History](https://github.com/CMQ1996/PP4-/commits/main/)
-
 ## Testing
 
 NewsHub was tested throughout development to ensure that
