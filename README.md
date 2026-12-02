@@ -715,6 +715,18 @@ functional testing and code validation.
 
 ![Desktop Lighthouse Results](documentation/lighthouse/homepage-desktop.png)
 
+### JavaScript Testing
+
+NewsHub does not implement custom JavaScript.
+Application functionality is handled through Django,
+Python, HTML and CSS.
+
+Interactive functionality was assessed through manual
+functional testing, including form submissions,
+authentication, navigation and CRUD operations.
+
+No separate custom JavaScript tests were performed.
+
 ### Defensive Programming
 
 Defensive programming was implemented throughout
