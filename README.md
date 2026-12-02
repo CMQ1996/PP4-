@@ -747,6 +747,80 @@ including:
 These measures help protect the application and
 prevent unauthorised modification of user content.
 
+### User Notification Testing
+
+Django's built-in messages framework provides feedback
+to users following successful changes to posts and comments.
+
+Notifications display with a green background and
+automatically fade out after seven seconds.
+
+| Action | Expected Notification | Result |
+|---|---|---|
+| Create Post | Post successfully created. | Pass |
+| Edit Post | Post successfully updated. | Pass |
+| Delete Post | Post successfully deleted. | Pass |
+| Add Comment | Comment successfully added. | Pass |
+| Edit Comment | Comment successfully updated. | Pass |
+| Delete Comment | Comment successfully deleted. | Pass |
+
+All six notifications were successfully tested in the
+local development environment.
+
+The updated application was deployed to Heroku and
+notification functionality was confirmed on the live website.
+
+The modified HTML, CSS and Python code were revalidated
+with no reported errors.
+
+#### Notification Testing Evidence
+
+<details>
+<summary>Create Post Notification</summary>
+
+![Create Post Notification](documentation/notifications/create-post.png)
+
+</details>
+
+<details>
+<summary>Edit Post Notification</summary>
+
+![Edit Post Notification](documentation/notifications/edit-post.png)
+
+</details>
+
+<details>
+<summary>Delete Post Notification</summary>
+
+![Delete Post Notification](documentation/notifications/delete-post.png)
+
+</details>
+
+<details>
+<summary>Add Comment Notification</summary>
+
+![Add Comment Notification](documentation/notifications/add-comment.png)
+
+</details>
+
+<details>
+<summary>Edit Comment Notification</summary>
+
+![Edit Comment Notification](documentation/notifications/edit-comment.png)
+
+</details>
+
+<details>
+<summary>Delete Comment Notification</summary>
+
+![Delete Comment Notification](documentation/notifications/delete-comment.png)
+
+</details>
+
+The screenshots were captured during local development
+and include notifications before and after the final
+CSS styling was applied.
+
 ### User Story Testing
 
 The following user stories were reviewed against
